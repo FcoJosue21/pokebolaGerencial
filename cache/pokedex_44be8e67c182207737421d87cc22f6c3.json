@@ -1,0 +1,536 @@
+{
+    "source": "pokeapi",
+    "generated_at": "2026-06-05T18:28:45-06:00",
+    "limit": 12,
+    "type": "fire",
+    "pokemon": [
+        {
+            "id": 4,
+            "name": "charmander",
+            "display_name": "Charmander",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+            "types": [
+                "fire"
+            ],
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ],
+            "stats": {
+                "hp": 39,
+                "attack": 52,
+                "defense": 43,
+                "special-attack": 60,
+                "special-defense": 50,
+                "speed": 65,
+                "special_attack": 60,
+                "special_defense": 50
+            },
+            "best_stat": {
+                "name": "speed",
+                "label": "Velocidad",
+                "value": 65
+            },
+            "power_score": 309,
+            "role": "Balanceado",
+            "height": 6,
+            "weight": 85,
+            "base_experience": 62
+        },
+        {
+            "id": 5,
+            "name": "charmeleon",
+            "display_name": "Charmeleon",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png",
+            "types": [
+                "fire"
+            ],
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ],
+            "stats": {
+                "hp": 58,
+                "attack": 64,
+                "defense": 58,
+                "special-attack": 80,
+                "special-defense": 65,
+                "speed": 80,
+                "special_attack": 80,
+                "special_defense": 65
+            },
+            "best_stat": {
+                "name": "special-attack",
+                "label": "At. Esp.",
+                "value": 80
+            },
+            "power_score": 405,
+            "role": "Balanceado",
+            "height": 11,
+            "weight": 190,
+            "base_experience": 142
+        },
+        {
+            "id": 6,
+            "name": "charizard",
+            "display_name": "Charizard",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png",
+            "types": [
+                "fire",
+                "flying"
+            ],
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ],
+            "stats": {
+                "hp": 78,
+                "attack": 84,
+                "defense": 78,
+                "special-attack": 109,
+                "special-defense": 85,
+                "speed": 100,
+                "special_attack": 109,
+                "special_defense": 85
+            },
+            "best_stat": {
+                "name": "special-attack",
+                "label": "At. Esp.",
+                "value": 109
+            },
+            "power_score": 534,
+            "role": "Velocidad ofensiva",
+            "height": 17,
+            "weight": 905,
+            "base_experience": 240
+        },
+        {
+            "id": 37,
+            "name": "vulpix",
+            "display_name": "Vulpix",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/37.png",
+            "types": [
+                "fire"
+            ],
+            "abilities": [
+                "Flash Fire",
+                "Drought"
+            ],
+            "stats": {
+                "hp": 38,
+                "attack": 41,
+                "defense": 40,
+                "special-attack": 50,
+                "special-defense": 65,
+                "speed": 65,
+                "special_attack": 50,
+                "special_defense": 65
+            },
+            "best_stat": {
+                "name": "special-defense",
+                "label": "Def. Esp.",
+                "value": 65
+            },
+            "power_score": 299,
+            "role": "Balanceado",
+            "height": 6,
+            "weight": 99,
+            "base_experience": 60
+        },
+        {
+            "id": 38,
+            "name": "ninetales",
+            "display_name": "Ninetales",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png",
+            "types": [
+                "fire"
+            ],
+            "abilities": [
+                "Flash Fire",
+                "Drought"
+            ],
+            "stats": {
+                "hp": 73,
+                "attack": 76,
+                "defense": 75,
+                "special-attack": 81,
+                "special-defense": 100,
+                "speed": 100,
+                "special_attack": 81,
+                "special_defense": 100
+            },
+            "best_stat": {
+                "name": "special-defense",
+                "label": "Def. Esp.",
+                "value": 100
+            },
+            "power_score": 505,
+            "role": "Tanque",
+            "height": 11,
+            "weight": 199,
+            "base_experience": 177
+        },
+        {
+            "id": 58,
+            "name": "growlithe",
+            "display_name": "Growlithe",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/58.png",
+            "types": [
+                "fire"
+            ],
+            "abilities": [
+                "Intimidate",
+                "Flash Fire",
+                "Justified"
+            ],
+            "stats": {
+                "hp": 55,
+                "attack": 70,
+                "defense": 45,
+                "special-attack": 70,
+                "special-defense": 50,
+                "speed": 60,
+                "special_attack": 70,
+                "special_defense": 50
+            },
+            "best_stat": {
+                "name": "attack",
+                "label": "Ataque",
+                "value": 70
+            },
+            "power_score": 350,
+            "role": "Balanceado",
+            "height": 7,
+            "weight": 190,
+            "base_experience": 70
+        },
+        {
+            "id": 59,
+            "name": "arcanine",
+            "display_name": "Arcanine",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png",
+            "types": [
+                "fire"
+            ],
+            "abilities": [
+                "Intimidate",
+                "Flash Fire",
+                "Justified"
+            ],
+            "stats": {
+                "hp": 90,
+                "attack": 110,
+                "defense": 80,
+                "special-attack": 100,
+                "special-defense": 80,
+                "speed": 95,
+                "special_attack": 100,
+                "special_defense": 80
+            },
+            "best_stat": {
+                "name": "attack",
+                "label": "Ataque",
+                "value": 110
+            },
+            "power_score": 555,
+            "role": "Tanque",
+            "height": 19,
+            "weight": 1550,
+            "base_experience": 194
+        },
+        {
+            "id": 77,
+            "name": "ponyta",
+            "display_name": "Ponyta",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png",
+            "types": [
+                "fire"
+            ],
+            "abilities": [
+                "Run Away",
+                "Flash Fire",
+                "Flame Body"
+            ],
+            "stats": {
+                "hp": 50,
+                "attack": 85,
+                "defense": 55,
+                "special-attack": 65,
+                "special-defense": 65,
+                "speed": 90,
+                "special_attack": 65,
+                "special_defense": 65
+            },
+            "best_stat": {
+                "name": "speed",
+                "label": "Velocidad",
+                "value": 90
+            },
+            "power_score": 410,
+            "role": "Rapido",
+            "height": 10,
+            "weight": 300,
+            "base_experience": 82
+        },
+        {
+            "id": 78,
+            "name": "rapidash",
+            "display_name": "Rapidash",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/78.png",
+            "types": [
+                "fire"
+            ],
+            "abilities": [
+                "Run Away",
+                "Flash Fire",
+                "Flame Body"
+            ],
+            "stats": {
+                "hp": 65,
+                "attack": 100,
+                "defense": 70,
+                "special-attack": 80,
+                "special-defense": 80,
+                "speed": 105,
+                "special_attack": 80,
+                "special_defense": 80
+            },
+            "best_stat": {
+                "name": "speed",
+                "label": "Velocidad",
+                "value": 105
+            },
+            "power_score": 500,
+            "role": "Velocidad ofensiva",
+            "height": 17,
+            "weight": 950,
+            "base_experience": 175
+        },
+        {
+            "id": 126,
+            "name": "magmar",
+            "display_name": "Magmar",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/126.png",
+            "types": [
+                "fire"
+            ],
+            "abilities": [
+                "Flame Body",
+                "Vital Spirit"
+            ],
+            "stats": {
+                "hp": 65,
+                "attack": 95,
+                "defense": 57,
+                "special-attack": 100,
+                "special-defense": 85,
+                "speed": 93,
+                "special_attack": 100,
+                "special_defense": 85
+            },
+            "best_stat": {
+                "name": "special-attack",
+                "label": "At. Esp.",
+                "value": 100
+            },
+            "power_score": 495,
+            "role": "Rapido",
+            "height": 13,
+            "weight": 445,
+            "base_experience": 173
+        },
+        {
+            "id": 136,
+            "name": "flareon",
+            "display_name": "Flareon",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png",
+            "types": [
+                "fire"
+            ],
+            "abilities": [
+                "Flash Fire",
+                "Guts"
+            ],
+            "stats": {
+                "hp": 65,
+                "attack": 130,
+                "defense": 60,
+                "special-attack": 95,
+                "special-defense": 110,
+                "speed": 65,
+                "special_attack": 95,
+                "special_defense": 110
+            },
+            "best_stat": {
+                "name": "attack",
+                "label": "Ataque",
+                "value": 130
+            },
+            "power_score": 525,
+            "role": "Atacante fisico",
+            "height": 9,
+            "weight": 250,
+            "base_experience": 184
+        },
+        {
+            "id": 146,
+            "name": "moltres",
+            "display_name": "Moltres",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/146.png",
+            "types": [
+                "fire",
+                "flying"
+            ],
+            "abilities": [
+                "Pressure",
+                "Flame Body"
+            ],
+            "stats": {
+                "hp": 90,
+                "attack": 100,
+                "defense": 90,
+                "special-attack": 125,
+                "special-defense": 85,
+                "speed": 90,
+                "special_attack": 125,
+                "special_defense": 85
+            },
+            "best_stat": {
+                "name": "special-attack",
+                "label": "At. Esp.",
+                "value": 125
+            },
+            "power_score": 580,
+            "role": "Tanque",
+            "height": 20,
+            "weight": 600,
+            "base_experience": 261
+        }
+    ],
+    "summary": {
+        "total": 12,
+        "dominant_type": "fire",
+        "dominant_type_count": 12,
+        "strongest": {
+            "id": 146,
+            "name": "moltres",
+            "display_name": "Moltres",
+            "power_score": 580,
+            "role": "Tanque"
+        },
+        "fastest": {
+            "id": 78,
+            "name": "rapidash",
+            "display_name": "Rapidash",
+            "speed": 105,
+            "role": "Velocidad ofensiva"
+        },
+        "avg_power": 455.58,
+        "average_stats": {
+            "hp": 63.83,
+            "attack": 83.92,
+            "defense": 62.58,
+            "special-attack": 84.58,
+            "special-defense": 76.67,
+            "speed": 84,
+            "special_attack": 84.58,
+            "special_defense": 76.67
+        },
+        "type_counts": {
+            "fire": 12,
+            "flying": 2
+        },
+        "power_ranking": [
+            {
+                "id": 146,
+                "name": "moltres",
+                "display_name": "Moltres",
+                "power_score": 580,
+                "role": "Tanque"
+            },
+            {
+                "id": 59,
+                "name": "arcanine",
+                "display_name": "Arcanine",
+                "power_score": 555,
+                "role": "Tanque"
+            },
+            {
+                "id": 6,
+                "name": "charizard",
+                "display_name": "Charizard",
+                "power_score": 534,
+                "role": "Velocidad ofensiva"
+            },
+            {
+                "id": 136,
+                "name": "flareon",
+                "display_name": "Flareon",
+                "power_score": 525,
+                "role": "Atacante fisico"
+            },
+            {
+                "id": 38,
+                "name": "ninetales",
+                "display_name": "Ninetales",
+                "power_score": 505,
+                "role": "Tanque"
+            },
+            {
+                "id": 78,
+                "name": "rapidash",
+                "display_name": "Rapidash",
+                "power_score": 500,
+                "role": "Velocidad ofensiva"
+            },
+            {
+                "id": 126,
+                "name": "magmar",
+                "display_name": "Magmar",
+                "power_score": 495,
+                "role": "Rapido"
+            },
+            {
+                "id": 77,
+                "name": "ponyta",
+                "display_name": "Ponyta",
+                "power_score": 410,
+                "role": "Rapido"
+            },
+            {
+                "id": 5,
+                "name": "charmeleon",
+                "display_name": "Charmeleon",
+                "power_score": 405,
+                "role": "Balanceado"
+            },
+            {
+                "id": 58,
+                "name": "growlithe",
+                "display_name": "Growlithe",
+                "power_score": 350,
+                "role": "Balanceado"
+            }
+        ]
+    },
+    "available_types": [
+        "normal",
+        "fire",
+        "water",
+        "grass",
+        "electric",
+        "ice",
+        "fighting",
+        "poison",
+        "ground",
+        "flying",
+        "psychic",
+        "bug",
+        "rock",
+        "ghost",
+        "dragon",
+        "dark",
+        "steel",
+        "fairy"
+    ]
+}

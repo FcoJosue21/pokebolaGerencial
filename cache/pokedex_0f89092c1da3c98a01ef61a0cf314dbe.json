@@ -1,0 +1,546 @@
+{
+    "source": "pokeapi",
+    "generated_at": "2026-06-05T18:28:13-06:00",
+    "limit": 12,
+    "type": "grass",
+    "pokemon": [
+        {
+            "id": 1,
+            "name": "bulbasaur",
+            "display_name": "Bulbasaur",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
+            "types": [
+                "grass",
+                "poison"
+            ],
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ],
+            "stats": {
+                "hp": 45,
+                "attack": 49,
+                "defense": 49,
+                "special-attack": 65,
+                "special-defense": 65,
+                "speed": 45,
+                "special_attack": 65,
+                "special_defense": 65
+            },
+            "best_stat": {
+                "name": "special-attack",
+                "label": "At. Esp.",
+                "value": 65
+            },
+            "power_score": 318,
+            "role": "Balanceado",
+            "height": 7,
+            "weight": 69,
+            "base_experience": 64
+        },
+        {
+            "id": 2,
+            "name": "ivysaur",
+            "display_name": "Ivysaur",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png",
+            "types": [
+                "grass",
+                "poison"
+            ],
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ],
+            "stats": {
+                "hp": 60,
+                "attack": 62,
+                "defense": 63,
+                "special-attack": 80,
+                "special-defense": 80,
+                "speed": 60,
+                "special_attack": 80,
+                "special_defense": 80
+            },
+            "best_stat": {
+                "name": "special-attack",
+                "label": "At. Esp.",
+                "value": 80
+            },
+            "power_score": 405,
+            "role": "Balanceado",
+            "height": 10,
+            "weight": 130,
+            "base_experience": 142
+        },
+        {
+            "id": 3,
+            "name": "venusaur",
+            "display_name": "Venusaur",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png",
+            "types": [
+                "grass",
+                "poison"
+            ],
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ],
+            "stats": {
+                "hp": 80,
+                "attack": 82,
+                "defense": 83,
+                "special-attack": 100,
+                "special-defense": 100,
+                "speed": 80,
+                "special_attack": 100,
+                "special_defense": 100
+            },
+            "best_stat": {
+                "name": "special-attack",
+                "label": "At. Esp.",
+                "value": 100
+            },
+            "power_score": 525,
+            "role": "Tanque",
+            "height": 20,
+            "weight": 1000,
+            "base_experience": 236
+        },
+        {
+            "id": 43,
+            "name": "oddish",
+            "display_name": "Oddish",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/43.png",
+            "types": [
+                "grass",
+                "poison"
+            ],
+            "abilities": [
+                "Chlorophyll",
+                "Run Away"
+            ],
+            "stats": {
+                "hp": 45,
+                "attack": 50,
+                "defense": 55,
+                "special-attack": 75,
+                "special-defense": 65,
+                "speed": 30,
+                "special_attack": 75,
+                "special_defense": 65
+            },
+            "best_stat": {
+                "name": "special-attack",
+                "label": "At. Esp.",
+                "value": 75
+            },
+            "power_score": 320,
+            "role": "Balanceado",
+            "height": 5,
+            "weight": 54,
+            "base_experience": 64
+        },
+        {
+            "id": 44,
+            "name": "gloom",
+            "display_name": "Gloom",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/44.png",
+            "types": [
+                "grass",
+                "poison"
+            ],
+            "abilities": [
+                "Chlorophyll",
+                "Stench"
+            ],
+            "stats": {
+                "hp": 60,
+                "attack": 65,
+                "defense": 70,
+                "special-attack": 85,
+                "special-defense": 75,
+                "speed": 40,
+                "special_attack": 85,
+                "special_defense": 75
+            },
+            "best_stat": {
+                "name": "special-attack",
+                "label": "At. Esp.",
+                "value": 85
+            },
+            "power_score": 395,
+            "role": "Balanceado",
+            "height": 8,
+            "weight": 86,
+            "base_experience": 138
+        },
+        {
+            "id": 45,
+            "name": "vileplume",
+            "display_name": "Vileplume",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png",
+            "types": [
+                "grass",
+                "poison"
+            ],
+            "abilities": [
+                "Chlorophyll",
+                "Effect Spore"
+            ],
+            "stats": {
+                "hp": 75,
+                "attack": 80,
+                "defense": 85,
+                "special-attack": 110,
+                "special-defense": 90,
+                "speed": 50,
+                "special_attack": 110,
+                "special_defense": 90
+            },
+            "best_stat": {
+                "name": "special-attack",
+                "label": "At. Esp.",
+                "value": 110
+            },
+            "power_score": 490,
+            "role": "Tanque",
+            "height": 12,
+            "weight": 186,
+            "base_experience": 221
+        },
+        {
+            "id": 46,
+            "name": "paras",
+            "display_name": "Paras",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/46.png",
+            "types": [
+                "bug",
+                "grass"
+            ],
+            "abilities": [
+                "Effect Spore",
+                "Dry Skin",
+                "Damp"
+            ],
+            "stats": {
+                "hp": 35,
+                "attack": 70,
+                "defense": 55,
+                "special-attack": 45,
+                "special-defense": 55,
+                "speed": 25,
+                "special_attack": 45,
+                "special_defense": 55
+            },
+            "best_stat": {
+                "name": "attack",
+                "label": "Ataque",
+                "value": 70
+            },
+            "power_score": 285,
+            "role": "Balanceado",
+            "height": 3,
+            "weight": 54,
+            "base_experience": 57
+        },
+        {
+            "id": 47,
+            "name": "parasect",
+            "display_name": "Parasect",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/47.png",
+            "types": [
+                "bug",
+                "grass"
+            ],
+            "abilities": [
+                "Effect Spore",
+                "Dry Skin",
+                "Damp"
+            ],
+            "stats": {
+                "hp": 60,
+                "attack": 95,
+                "defense": 80,
+                "special-attack": 60,
+                "special-defense": 80,
+                "speed": 30,
+                "special_attack": 60,
+                "special_defense": 80
+            },
+            "best_stat": {
+                "name": "attack",
+                "label": "Ataque",
+                "value": 95
+            },
+            "power_score": 405,
+            "role": "Atacante fisico",
+            "height": 10,
+            "weight": 295,
+            "base_experience": 142
+        },
+        {
+            "id": 69,
+            "name": "bellsprout",
+            "display_name": "Bellsprout",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/69.png",
+            "types": [
+                "grass",
+                "poison"
+            ],
+            "abilities": [
+                "Chlorophyll",
+                "Gluttony"
+            ],
+            "stats": {
+                "hp": 50,
+                "attack": 75,
+                "defense": 35,
+                "special-attack": 70,
+                "special-defense": 30,
+                "speed": 40,
+                "special_attack": 70,
+                "special_defense": 30
+            },
+            "best_stat": {
+                "name": "attack",
+                "label": "Ataque",
+                "value": 75
+            },
+            "power_score": 300,
+            "role": "Balanceado",
+            "height": 7,
+            "weight": 40,
+            "base_experience": 60
+        },
+        {
+            "id": 70,
+            "name": "weepinbell",
+            "display_name": "Weepinbell",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/70.png",
+            "types": [
+                "grass",
+                "poison"
+            ],
+            "abilities": [
+                "Chlorophyll",
+                "Gluttony"
+            ],
+            "stats": {
+                "hp": 65,
+                "attack": 90,
+                "defense": 50,
+                "special-attack": 85,
+                "special-defense": 45,
+                "speed": 55,
+                "special_attack": 85,
+                "special_defense": 45
+            },
+            "best_stat": {
+                "name": "attack",
+                "label": "Ataque",
+                "value": 90
+            },
+            "power_score": 390,
+            "role": "Balanceado",
+            "height": 10,
+            "weight": 64,
+            "base_experience": 137
+        },
+        {
+            "id": 71,
+            "name": "victreebel",
+            "display_name": "Victreebel",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/71.png",
+            "types": [
+                "grass",
+                "poison"
+            ],
+            "abilities": [
+                "Chlorophyll",
+                "Gluttony"
+            ],
+            "stats": {
+                "hp": 80,
+                "attack": 105,
+                "defense": 65,
+                "special-attack": 100,
+                "special-defense": 70,
+                "speed": 70,
+                "special_attack": 100,
+                "special_defense": 70
+            },
+            "best_stat": {
+                "name": "attack",
+                "label": "Ataque",
+                "value": 105
+            },
+            "power_score": 490,
+            "role": "Balanceado",
+            "height": 17,
+            "weight": 155,
+            "base_experience": 221
+        },
+        {
+            "id": 102,
+            "name": "exeggcute",
+            "display_name": "Exeggcute",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/102.png",
+            "types": [
+                "grass",
+                "psychic"
+            ],
+            "abilities": [
+                "Chlorophyll",
+                "Harvest"
+            ],
+            "stats": {
+                "hp": 60,
+                "attack": 40,
+                "defense": 80,
+                "special-attack": 60,
+                "special-defense": 45,
+                "speed": 40,
+                "special_attack": 60,
+                "special_defense": 45
+            },
+            "best_stat": {
+                "name": "defense",
+                "label": "Defensa",
+                "value": 80
+            },
+            "power_score": 325,
+            "role": "Balanceado",
+            "height": 4,
+            "weight": 25,
+            "base_experience": 65
+        }
+    ],
+    "summary": {
+        "total": 12,
+        "dominant_type": "grass",
+        "dominant_type_count": 12,
+        "strongest": {
+            "id": 3,
+            "name": "venusaur",
+            "display_name": "Venusaur",
+            "power_score": 525,
+            "role": "Tanque"
+        },
+        "fastest": {
+            "id": 3,
+            "name": "venusaur",
+            "display_name": "Venusaur",
+            "speed": 80,
+            "role": "Tanque"
+        },
+        "avg_power": 387.33,
+        "average_stats": {
+            "hp": 59.58,
+            "attack": 71.92,
+            "defense": 64.17,
+            "special-attack": 77.92,
+            "special-defense": 66.67,
+            "speed": 47.08,
+            "special_attack": 77.92,
+            "special_defense": 66.67
+        },
+        "type_counts": {
+            "grass": 12,
+            "poison": 9,
+            "bug": 2,
+            "psychic": 1
+        },
+        "power_ranking": [
+            {
+                "id": 3,
+                "name": "venusaur",
+                "display_name": "Venusaur",
+                "power_score": 525,
+                "role": "Tanque"
+            },
+            {
+                "id": 45,
+                "name": "vileplume",
+                "display_name": "Vileplume",
+                "power_score": 490,
+                "role": "Tanque"
+            },
+            {
+                "id": 71,
+                "name": "victreebel",
+                "display_name": "Victreebel",
+                "power_score": 490,
+                "role": "Balanceado"
+            },
+            {
+                "id": 2,
+                "name": "ivysaur",
+                "display_name": "Ivysaur",
+                "power_score": 405,
+                "role": "Balanceado"
+            },
+            {
+                "id": 47,
+                "name": "parasect",
+                "display_name": "Parasect",
+                "power_score": 405,
+                "role": "Atacante fisico"
+            },
+            {
+                "id": 44,
+                "name": "gloom",
+                "display_name": "Gloom",
+                "power_score": 395,
+                "role": "Balanceado"
+            },
+            {
+                "id": 70,
+                "name": "weepinbell",
+                "display_name": "Weepinbell",
+                "power_score": 390,
+                "role": "Balanceado"
+            },
+            {
+                "id": 102,
+                "name": "exeggcute",
+                "display_name": "Exeggcute",
+                "power_score": 325,
+                "role": "Balanceado"
+            },
+            {
+                "id": 43,
+                "name": "oddish",
+                "display_name": "Oddish",
+                "power_score": 320,
+                "role": "Balanceado"
+            },
+            {
+                "id": 1,
+                "name": "bulbasaur",
+                "display_name": "Bulbasaur",
+                "power_score": 318,
+                "role": "Balanceado"
+            }
+        ]
+    },
+    "available_types": [
+        "normal",
+        "fire",
+        "water",
+        "grass",
+        "electric",
+        "ice",
+        "fighting",
+        "poison",
+        "ground",
+        "flying",
+        "psychic",
+        "bug",
+        "rock",
+        "ghost",
+        "dragon",
+        "dark",
+        "steel",
+        "fairy"
+    ]
+}

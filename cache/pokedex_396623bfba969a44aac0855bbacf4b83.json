@@ -1,0 +1,310 @@
+{
+    "source": "pokeapi",
+    "generated_at": "2026-06-07T17:18:26-06:00",
+    "limit": 6,
+    "type": "all",
+    "pokemon": [
+        {
+            "id": 1,
+            "name": "bulbasaur",
+            "display_name": "Bulbasaur",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
+            "types": [
+                "grass",
+                "poison"
+            ],
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ],
+            "stats": {
+                "hp": 45,
+                "attack": 49,
+                "defense": 49,
+                "special-attack": 65,
+                "special-defense": 65,
+                "speed": 45,
+                "special_attack": 65,
+                "special_defense": 65
+            },
+            "best_stat": {
+                "name": "special-attack",
+                "label": "At. Esp.",
+                "value": 65
+            },
+            "power_score": 318,
+            "role": "Balanceado",
+            "height": 7,
+            "weight": 69,
+            "base_experience": 64
+        },
+        {
+            "id": 2,
+            "name": "ivysaur",
+            "display_name": "Ivysaur",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png",
+            "types": [
+                "grass",
+                "poison"
+            ],
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ],
+            "stats": {
+                "hp": 60,
+                "attack": 62,
+                "defense": 63,
+                "special-attack": 80,
+                "special-defense": 80,
+                "speed": 60,
+                "special_attack": 80,
+                "special_defense": 80
+            },
+            "best_stat": {
+                "name": "special-attack",
+                "label": "At. Esp.",
+                "value": 80
+            },
+            "power_score": 405,
+            "role": "Balanceado",
+            "height": 10,
+            "weight": 130,
+            "base_experience": 142
+        },
+        {
+            "id": 3,
+            "name": "venusaur",
+            "display_name": "Venusaur",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png",
+            "types": [
+                "grass",
+                "poison"
+            ],
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ],
+            "stats": {
+                "hp": 80,
+                "attack": 82,
+                "defense": 83,
+                "special-attack": 100,
+                "special-defense": 100,
+                "speed": 80,
+                "special_attack": 100,
+                "special_defense": 100
+            },
+            "best_stat": {
+                "name": "special-attack",
+                "label": "At. Esp.",
+                "value": 100
+            },
+            "power_score": 525,
+            "role": "Tanque",
+            "height": 20,
+            "weight": 1000,
+            "base_experience": 236
+        },
+        {
+            "id": 4,
+            "name": "charmander",
+            "display_name": "Charmander",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+            "types": [
+                "fire"
+            ],
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ],
+            "stats": {
+                "hp": 39,
+                "attack": 52,
+                "defense": 43,
+                "special-attack": 60,
+                "special-defense": 50,
+                "speed": 65,
+                "special_attack": 60,
+                "special_defense": 50
+            },
+            "best_stat": {
+                "name": "speed",
+                "label": "Velocidad",
+                "value": 65
+            },
+            "power_score": 309,
+            "role": "Balanceado",
+            "height": 6,
+            "weight": 85,
+            "base_experience": 62
+        },
+        {
+            "id": 5,
+            "name": "charmeleon",
+            "display_name": "Charmeleon",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png",
+            "types": [
+                "fire"
+            ],
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ],
+            "stats": {
+                "hp": 58,
+                "attack": 64,
+                "defense": 58,
+                "special-attack": 80,
+                "special-defense": 65,
+                "speed": 80,
+                "special_attack": 80,
+                "special_defense": 65
+            },
+            "best_stat": {
+                "name": "special-attack",
+                "label": "At. Esp.",
+                "value": 80
+            },
+            "power_score": 405,
+            "role": "Balanceado",
+            "height": 11,
+            "weight": 190,
+            "base_experience": 142
+        },
+        {
+            "id": 6,
+            "name": "charizard",
+            "display_name": "Charizard",
+            "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png",
+            "types": [
+                "fire",
+                "flying"
+            ],
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ],
+            "stats": {
+                "hp": 78,
+                "attack": 84,
+                "defense": 78,
+                "special-attack": 109,
+                "special-defense": 85,
+                "speed": 100,
+                "special_attack": 109,
+                "special_defense": 85
+            },
+            "best_stat": {
+                "name": "special-attack",
+                "label": "At. Esp.",
+                "value": 109
+            },
+            "power_score": 534,
+            "role": "Velocidad ofensiva",
+            "height": 17,
+            "weight": 905,
+            "base_experience": 240
+        }
+    ],
+    "summary": {
+        "total": 6,
+        "dominant_type": "grass",
+        "dominant_type_count": 3,
+        "strongest": {
+            "id": 6,
+            "name": "charizard",
+            "display_name": "Charizard",
+            "power_score": 534,
+            "role": "Velocidad ofensiva"
+        },
+        "fastest": {
+            "id": 6,
+            "name": "charizard",
+            "display_name": "Charizard",
+            "speed": 100,
+            "role": "Velocidad ofensiva"
+        },
+        "avg_power": 416,
+        "average_stats": {
+            "hp": 60,
+            "attack": 65.5,
+            "defense": 62.33,
+            "special-attack": 82.33,
+            "special-defense": 74.17,
+            "speed": 71.67,
+            "special_attack": 82.33,
+            "special_defense": 74.17
+        },
+        "type_counts": {
+            "grass": 3,
+            "poison": 3,
+            "fire": 3,
+            "flying": 1
+        },
+        "power_ranking": [
+            {
+                "id": 6,
+                "name": "charizard",
+                "display_name": "Charizard",
+                "power_score": 534,
+                "role": "Velocidad ofensiva"
+            },
+            {
+                "id": 3,
+                "name": "venusaur",
+                "display_name": "Venusaur",
+                "power_score": 525,
+                "role": "Tanque"
+            },
+            {
+                "id": 2,
+                "name": "ivysaur",
+                "display_name": "Ivysaur",
+                "power_score": 405,
+                "role": "Balanceado"
+            },
+            {
+                "id": 5,
+                "name": "charmeleon",
+                "display_name": "Charmeleon",
+                "power_score": 405,
+                "role": "Balanceado"
+            },
+            {
+                "id": 1,
+                "name": "bulbasaur",
+                "display_name": "Bulbasaur",
+                "power_score": 318,
+                "role": "Balanceado"
+            },
+            {
+                "id": 4,
+                "name": "charmander",
+                "display_name": "Charmander",
+                "power_score": 309,
+                "role": "Balanceado"
+            }
+        ]
+    },
+    "available_types": [
+        "normal",
+        "fire",
+        "water",
+        "grass",
+        "electric",
+        "ice",
+        "fighting",
+        "poison",
+        "ground",
+        "flying",
+        "psychic",
+        "bug",
+        "rock",
+        "ghost",
+        "dragon",
+        "dark",
+        "steel",
+        "fairy"
+    ]
+}
